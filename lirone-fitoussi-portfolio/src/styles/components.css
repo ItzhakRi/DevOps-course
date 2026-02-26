@@ -1,0 +1,374 @@
+/* Portfolio Components Styling */
+
+/* Navigation Styling */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 1rem 0;
+    z-index: 1000;
+    border-bottom: 2px solid #00ff00;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #00ff00;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 10px #00ff00;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: #ffff00;
+    text-shadow: 0 0 20px #ffff00;
+    transform: scale(1.1);
+}
+
+nav a.active {
+    border-bottom: 2px solid #ffff00;
+    color: #ffff00;
+    text-shadow: 0 0 20px #ffff00;
+}
+
+/* Main content area */
+main, .content {
+    margin-top: 60px;
+    padding: 2rem;
+    min-height: calc(100vh - 60px);
+}
+
+/* Section styling */
+section {
+    margin: 3rem 0;
+    padding: 2rem;
+    background-color: rgba(0, 20, 0, 0.5);
+    border: 1px solid #00ff00;
+    border-radius: 5px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+}
+
+section h2 {
+    color: #ffff00;
+    font-size: 2.5rem;
+    margin-top: 0;
+    text-shadow: 0 0 15px #ffff00;
+    border-bottom: 2px solid #00ff00;
+    padding-bottom: 1rem;
+}
+
+section h3 {
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+    margin-top: 1.5rem;
+}
+
+/* Project cards */
+.project-card, .card {
+    background-color: rgba(0, 30, 0, 0.7);
+    border: 1px solid #00ff00;
+    border-radius: 5px;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+}
+
+.project-card:hover, .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px rgba(0, 255, 0, 0.5);
+    border-color: #ffff00;
+}
+
+.project-card h3, .card h3 {
+    color: #ffff00;
+    margin-top: 0;
+}
+
+.project-card p, .card p {
+    color: #00ff00;
+    line-height: 1.6;
+}
+
+.project-card .tech-stack, .card .tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.tech-tag {
+    background-color: rgba(0, 255, 0, 0.1);
+    color: #00ff00;
+    border: 1px solid #00ff00;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.tech-tag:hover {
+    background-color: #00ff00;
+    color: #000000;
+}
+
+/* Button styling */
+button, .btn {
+    background-color: #00ff00;
+    color: #000000;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+button:hover, .btn:hover {
+    background-color: #ffff00;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+button:active, .btn:active {
+    transform: scale(0.95);
+}
+
+button.secondary {
+    background-color: transparent;
+    border: 2px solid #00ff00;
+    color: #00ff00;
+}
+
+button.secondary:hover {
+    background-color: #00ff00;
+    color: #000000;
+}
+
+/* Form styling */
+form {
+    background-color: rgba(0, 30, 0, 0.7);
+    padding: 2rem;
+    border: 1px solid #00ff00;
+    border-radius: 5px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.2);
+}
+
+form label {
+    display: block;
+    color: #00ff00;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+form input, form textarea {
+    display: block;
+    width: 100%;
+    padding: 0.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 1px solid #00ff00;
+    color: #00ff00;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+form input:focus, form textarea:focus {
+    outline: none;
+    border-color: #ffff00;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.4);
+    background-color: rgba(0, 10, 0, 0.7);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+form button {
+    margin-top: 1rem;
+    width: 100%;
+}
+
+/* Skills section */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.skill-item {
+    background-color: rgba(0, 255, 0, 0.1);
+    border: 1px solid #00ff00;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.skill-item:hover {
+    background-color: #00ff00;
+    color: #000000;
+    text-shadow: none;
+    transform: scale(1.05);
+}
+
+/* Experience section */
+.experience-item {
+    background-color: rgba(0, 30, 0, 0.7);
+    border-left: 4px solid #00ff00;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 3px;
+}
+
+.experience-item h4 {
+    color: #ffff00;
+    margin-top: 0;
+    text-shadow: 0 0 10px #ffff00;
+}
+
+.experience-item .company {
+    color: #00ff00;
+    font-style: italic;
+    margin-top: 0.5rem;
+}
+
+.experience-item .duration {
+    color: #888888;
+    font-size: 0.9rem;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #00ff00;
+    color: #000000;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 999;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+.theme-toggle:hover {
+    background-color: #ffff00;
+    box-shadow: 0 0 30px rgba(255, 255, 0, 0.7);
+    transform: scale(1.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    section {
+        margin: 1rem 0;
+        padding: 1rem;
+    }
+
+    section h2 {
+        font-size: 1.8rem;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    main, .content {
+        margin-top: 100px;
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        padding: 0.5rem 0;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+
+    section {
+        padding: 0.8rem;
+    }
+
+    section h2 {
+        font-size: 1.5rem;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .project-card, .card {
+        padding: 1rem;
+    }
+}
+
+/* Light theme support */
+body.light-theme {
+    background-color: #f5f5f5;
+    color: #333333;
+}
+
+body.light-theme nav {
+    background-color: rgba(245, 245, 245, 0.95);
+    border-bottom-color: #333333;
+}
+
+body.light-theme nav a {
+    color: #333333;
+    text-shadow: none;
+}
+
+body.light-theme nav a:hover {
+    color: #0066cc;
+}
+
+body.light-theme section {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-color: #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+body.light-theme section h2 {
+    color: #0066cc;
+    text-shadow: none;
+}
+
+body.light-theme .project-card:hover,
+body.light-theme .card:hover {
+    box-shadow: 0 0 20px rgba(0, 102, 204, 0.3);
+}

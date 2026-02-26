@@ -5,12 +5,72 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lirone Fitoussi Portfolio</title>
     <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/components.css">
 </head>
 <body>
-    <div class="matrix-background">
-        <h1 class="name">Lirone Fitoussi</h1>
-        <p class="description">Welcome to my portfolio. Explore my projects and skills.</p>
-    </div>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home" data-page="home">Home</a></li>
+            <li><a href="#projects" data-page="projects">Projects</a></li>
+            <li><a href="#about" data-page="about">About</a></li>
+            <li><a href="#contact" data-page="contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="content">
+        <div class="matrix-background">
+            <h1 class="name">Lirone Fitoussi</h1>
+            <p class="description">Welcome to my portfolio. Explore my projects and skills.</p>
+        </div>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <div id="projects-container">
+                <!-- Projects will be loaded here by business logic -->
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I'm a passionate full-stack developer with expertise in modern web technologies.</p>
+            <h3>Skills</h3>
+            <div class="skills-container" id="skills-container">
+                <!-- Skills will be loaded here -->
+            </div>
+            <h3>Experience</h3>
+            <div id="experience-container">
+                <!-- Experience will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" title="Toggle Dark/Light Theme">🌙</button>
+
+    <!-- Matrix background effect -->
     <script src="scripts/script.js"></script>
+    <!-- Business logic -->
+    <script src="scripts/business.js"></script>
 </body>
 </html>
