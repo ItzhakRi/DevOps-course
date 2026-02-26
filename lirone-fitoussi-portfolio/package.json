@@ -1,0 +1,22 @@
+{
+  "name": "lirone-fitoussi-portfolio",
+  "version": "1.0.0",
+  "description": "A portfolio webpage for Lirone Fitoussi with a Matrix-themed design.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'No build process required'"
+  },
+  "keywords": [
+    "portfolio",
+    "matrix",
+    "web",
+    "design"
+  ],
+  "author": "Lirone Fitoussi",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "lirone-fitoussi-portfolio",
+  "version": "1.0.0",
+  "description": "A portfolio webpage for Lirone Fitoussi, inspired by the Matrix.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build step can be added here.'"
+  },
+  "keywords": [
+    "portfolio",
+    "matrix",
+    "web",
+    "design"
+  ],
+  "author": "Lirone Fitoussi",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
